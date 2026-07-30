@@ -4,7 +4,7 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route } from "react-router";
 import HomePage from "@/pages/home.tsx";
 import AboutPage from "@/pages/about.tsx";
-import HobbiesPage from "@/pages/hobbies.tsx";
+import HobbiesPage from "@/pages/socialmedia";
 
 createRoot(document.getElementById("root")!).render(
   <BrowserRouter>
